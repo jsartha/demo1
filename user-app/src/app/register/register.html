@@ -1,0 +1,19 @@
+<h2>Register</h2>
+
+<input
+type="text"
+placeholder="Enter Name"
+[(ngModel)]="user.name">
+
+<br><br>
+
+<input
+type="email"
+placeholder="Enter Email"
+[(ngModel)]="user.email">
+
+<br><br>
+
+<button (click)="register()">
+Register
+</button>
